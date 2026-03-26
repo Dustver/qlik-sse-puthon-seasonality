@@ -1,0 +1,53 @@
+2026-03-25 14:09:49,057 - INFO - __main__ : 123 - SSE ETS Forecast server started on port 50051
+2026-03-25 14:16:50,452 - INFO - __main__ : 123 - SSE ETS Forecast server started on port 50051
+2026-03-25 14:24:37,442 - ERROR - _server : 666 - Exception iterating responses: Invalid frequency: MS. Failed to parse with error message: ValueError("for Period, please use 'M' instead of 'MS'")
+Traceback (most recent call last):
+  File "pandas/_libs/tslibs/offsets.pyx", line 6313, in pandas._libs.tslibs.offsets.to_offset
+  File "pandas/_libs/tslibs/offsets.pyx", line 6195, in pandas._libs.tslibs.offsets._validate_to_offset_alias
+ValueError: for Period, please use 'M' instead of 'MS'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python313\Lib\site-packages\grpc\_server.py", line 652, in _take_response_from_response_iterator
+    return next(response_iterator), True
+           ~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\DATA\WORK\Python\seasonality\__main__.py", line 68, in _ets_forecast_next
+    rows, seasonal_override, _ = parse_request_rows(request_iterator)
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\DATA\WORK\Python\seasonality\ets_forecast.py", line 72, in parse_request_rows
+    dt = _parse_dual_date(row.duals[0])
+  File "C:\DATA\WORK\Python\seasonality\ets_forecast.py", line 40, in _parse_dual_date
+    return ts.to_period("M").to_timestamp("MS")
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "pandas/_libs/tslibs/period.pyx", line 2122, in pandas._libs.tslibs.period._Period.to_timestamp
+  File "pandas/_libs/tslibs/period.pyx", line 1844, in pandas._libs.tslibs.period._Period._maybe_convert_freq
+  File "pandas/_libs/tslibs/offsets.pyx", line 6352, in pandas._libs.tslibs.offsets.to_offset
+  File "pandas/_libs/tslibs/offsets.pyx", line 6137, in pandas._libs.tslibs.offsets.raise_invalid_freq
+ValueError: Invalid frequency: MS. Failed to parse with error message: ValueError("for Period, please use 'M' instead of 'MS'")
+2026-03-25 14:24:37,480 - ERROR - _server : 666 - Exception iterating responses: Invalid frequency: MS. Failed to parse with error message: ValueError("for Period, please use 'M' instead of 'MS'")
+Traceback (most recent call last):
+  File "pandas/_libs/tslibs/offsets.pyx", line 6313, in pandas._libs.tslibs.offsets.to_offset
+  File "pandas/_libs/tslibs/offsets.pyx", line 6195, in pandas._libs.tslibs.offsets._validate_to_offset_alias
+ValueError: for Period, please use 'M' instead of 'MS'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python313\Lib\site-packages\grpc\_server.py", line 652, in _take_response_from_response_iterator
+    return next(response_iterator), True
+           ~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\DATA\WORK\Python\seasonality\__main__.py", line 68, in _ets_forecast_next
+    rows, seasonal_override, _ = parse_request_rows(request_iterator)
+                                 ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\DATA\WORK\Python\seasonality\ets_forecast.py", line 72, in parse_request_rows
+    dt = _parse_dual_date(row.duals[0])
+  File "C:\DATA\WORK\Python\seasonality\ets_forecast.py", line 40, in _parse_dual_date
+    return ts.to_period("M").to_timestamp("MS")
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "pandas/_libs/tslibs/period.pyx", line 2122, in pandas._libs.tslibs.period._Period.to_timestamp
+  File "pandas/_libs/tslibs/period.pyx", line 1844, in pandas._libs.tslibs.period._Period._maybe_convert_freq
+  File "pandas/_libs/tslibs/offsets.pyx", line 6352, in pandas._libs.tslibs.offsets.to_offset
+  File "pandas/_libs/tslibs/offsets.pyx", line 6137, in pandas._libs.tslibs.offsets.raise_invalid_freq
+ValueError: Invalid frequency: MS. Failed to parse with error message: ValueError("for Period, please use 'M' instead of 'MS'")
+2026-03-25 14:27:23,383 - INFO - __main__ : 123 - SSE ETS Forecast server started on port 50051

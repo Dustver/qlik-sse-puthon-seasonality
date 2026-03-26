@@ -1,0 +1,53 @@
+{
+  "Functions": [
+    {
+      "Id": 0,
+      "Name": "ETSForecastNext",
+      "Type": 1,
+      "ReturnType": 1,
+      "Params": {
+        "date": 2,
+        "value": 1,
+        "seasonal_periods": 1
+      }
+    },
+    {
+      "Id": 1,
+      "Name": "ETSForecastTable",
+      "Type": 2,
+      "ReturnType": 1,
+      "Params": {
+        "date": 2,
+        "value": 1,
+        "seasonal_periods": 1,
+        "horizon": 1
+      }
+    },
+    {
+      "Id": 2,
+      "Name": "ETSSeasonality",
+      "Type": 1,
+      "ReturnType": 1,
+      "Params": {
+        "date": 2,
+        "value": 1,
+        "start_date": 2,
+        "end_date": 2,
+        "min_density": 1
+      }
+    },
+    {
+      "Id": 3,
+      "Name": "ETSSeasonalityETS",
+      "Type": 1,
+      "ReturnType": 1,
+      "Params": {
+        "date": 2,
+        "value": 1,
+        "start_date": 2,
+        "end_date": 2,
+        "min_density": 1
+      }
+    }
+  ]
+}

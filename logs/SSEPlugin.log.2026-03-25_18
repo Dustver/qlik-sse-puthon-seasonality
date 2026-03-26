@@ -1,0 +1,25 @@
+2026-03-25 18:22:11,935 - INFO - __main__ : 135 - SSE ETS Forecast server started on port 50051
+2026-03-25 18:25:27,316 - ERROR - _server : 666 - Exception iterating responses: float() argument must be a string or a real number, not 'NoneType'
+Traceback (most recent call last):
+  File "C:\Python313\Lib\site-packages\grpc\_server.py", line 652, in _take_response_from_response_iterator
+    return next(response_iterator), True
+           ~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\DATA\WORK\Python\seasonality\__main__.py", line 98, in _ets_seasonality
+    period = detect_seasonality_period(rows, seasonal_override, min_aicc_improvement)
+  File "C:\DATA\WORK\Python\seasonality\ets_forecast.py", line 321, in detect_seasonality_period
+    if improvement < float(min_aicc_improvement):
+                     ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'NoneType'
+2026-03-25 18:25:28,527 - ERROR - _server : 666 - Exception iterating responses: float() argument must be a string or a real number, not 'NoneType'
+Traceback (most recent call last):
+  File "C:\Python313\Lib\site-packages\grpc\_server.py", line 652, in _take_response_from_response_iterator
+    return next(response_iterator), True
+           ~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\DATA\WORK\Python\seasonality\__main__.py", line 98, in _ets_seasonality
+    period = detect_seasonality_period(rows, seasonal_override, min_aicc_improvement)
+  File "C:\DATA\WORK\Python\seasonality\ets_forecast.py", line 321, in detect_seasonality_period
+    if improvement < float(min_aicc_improvement):
+                     ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'NoneType'
+2026-03-25 18:33:19,770 - INFO - __main__ : 135 - SSE ETS Forecast server started on port 50051
+2026-03-25 18:40:22,310 - INFO - __main__ : 133 - SSE ETS Forecast server started on port 50051
